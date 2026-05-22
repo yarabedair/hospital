@@ -1,0 +1,24 @@
+.hospital-tree table thead > tr > th {
+    background-color: #013a51 !important;
+//     text-align: center !important;
+    color: #ffffff !important;
+    transition: all 0.5s;
+}
+.hospital-tree table thead > tr > th:hover {
+    background-color: #0475a3 !important;
+    color: #ffffff !important;
+    transition: all 0.5s;
+}
+.btn-primary{
+    background-color: #013a51;
+    border-color: #013a51;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s;
+}
+.btn-primary:hover{
+    background-color: #0475a3;
+    border-color: #0475a3;
+    transition: all 0.5s;
+}

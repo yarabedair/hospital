@@ -1,0 +1,32 @@
+<odoo>
+
+    <record id="account_tree" model="ir.ui.view">
+        <field name="name">account.tree</field>
+        <field name="model">account</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="code"/>
+                <field name="name"/>
+                <field name="account_type"/>
+                <field name="balance"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="account_form" model="ir.ui.view">
+        <field name="name">account.form</field>
+        <field name="model">account</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="code"/>
+                        <field name="name"/>
+                        <field name="account_type"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>

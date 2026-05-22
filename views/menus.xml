@@ -1,0 +1,30 @@
+<odoo>
+    <menuitem id="menu_hospital_root" name="Hospital" action="action_registration" sequence="0"
+              web_icon="hospital,static/src/img/icon.png"/>
+
+    <menuitem id="menu_registration" name="Registration" parent="menu_hospital_root" action="action_registration"
+              sequence="0"/>
+
+    <menuitem id="menu_crm" name="CRM" parent="menu_hospital_root" sequence="1"/>
+    <menuitem id="menu_patient" name="Patients" parent="menu_crm" action="patient_action" sequence="0"/>
+    <menuitem id="menu_doctor" name="Doctors" parent="menu_crm" action="doctor_action" sequence="1"/>
+    <menuitem id="menu_hospital_account_root" name="Account" parent="menu_hospital_root" sequence="2"/>
+
+    <menuitem id="menu_hospital_invoice"
+              name="Invoices"
+              parent="menu_hospital_accounting_root"
+              action="account.action_move_out_invoice_type"
+              sequence="0"/>
+
+    <menuitem id="menu_journal"
+              name="Journal"
+              parent="menu_account_root"
+              action="account.action_account_journal_form"
+              sequence="1"/>
+
+    <menuitem id="menu_hospital_chart_accounts"
+              name="Chart of Accounts"
+              parent="menu_hospital_accounting_root"
+              action="account.action_account_form"
+              sequence="2"/>
+</odoo>

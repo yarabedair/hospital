@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_patients,patients,model_patients,,1,1,1,1
+access_doctors,doctors,model_doctors,,1,1,1,1
+access_doctor_services_model,doctor_services_model,model_doctor_services_model,,1,1,1,1
+access_hospital_registration,hospital_registration,model_hospital_registration,,1,1,1,1
+access_hospital_account,hospital.account,model_hospital_account,,1,1,1,1
+access_hospital_journal,hospital.journal,model_hospital_journal,,1,1,1,1
+access_hospital_journal_line,hospital.journal.line,model_hospital_journal_line,,1,1,1,1

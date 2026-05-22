@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="view_doctor_form" model="ir.ui.view">
+            <field name="name">doctor.form</field>
+            <field name="model">doctors</field>
+            <field name="arch" type="xml">
+                <form string="Doctor" class="hospital-form">
+                    <sheet>
+                        <style>
+                            .greyContent {
+                            background: rgba(255, 255, 255, 0.8); /* Semi-transparent white like registration groups */
+                            border: 1px solid #00796B; /* Dark green border */
+                            border-radius: 10px; /* Rounded corners */
+                            padding: 15px; /* Adjusted padding */
+                            margin-bottom: 15px; /* Spacing */
+                            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow for depth */
+                            }
+                            .line > div > div {
+                            width: 1px;
+                            height: 265px;
+                            background-color: #00796B; /* Dark green line */
+                            }
+                            .line {
+                            width: 20px;
+                            }
+                            .col-fields {
+                            width: 48.5%;
+                            }
+                            .o_form_sheet {
+                            background: linear-gradient(135deg, #E0F7FA 0%, #B2DFDB 100%); /* Gradient background like
+                            registration */
+                            border: 2px solid #00796B; /* Border */
+                            border-radius: 15px; /* Rounded */
+                            box-shadow: 0 8px 16px rgba(0, 121, 107, 0.2); /* Shadow */
+                            padding: 20px; /* Padding */
+                            }
+                            .hospital-form .o_form_sheet {
+                            background: linear-gradient(135deg, #E0F7FA 0%, #B2DFDB 100%);
+                            border: 2px solid #00796B;
+                            border-radius: 15px;
+                            box-shadow: 0 8px 16px rgba(0, 121, 107, 0.2);
+                            padding: 30px; /* Increased padding for better spacing */
+                            margin: 20px; /* Added margin for outer spacing */
+                            }
+                            .hospital-form .o_form_sheet_bg {
+                            background: #F1F8E9 !important;
+                            }
+                            .hospital-form .oe_title {
+                            text-align: center !important;
+                            }
+                            .hospital-form .oe_title h1 {
+                            text-align: center !important;
+                            color: #00796B;
+                            font-weight: bold;
+                            font-size: 1.5em;
+                            margin-bottom: 20px;
+                            }
+                            .o_group {
+                            display: grid;
+                            grid-template-columns: 1fr 1fr; /* Two columns for better layout */
+                            gap: 20px; /* Spacing between groups */
+                            margin-bottom: 20px;
+                            }
+                            .o_group .o_group {
+                            grid-template-columns: 1fr; /* Single column inside groups if needed */
+                            }
+                            @media (max-width: 768px) {
+                            .hospital-form .o_form_sheet {
+                            padding: 15px;
+                            margin: 10px;
+                            }
+                            .o_group {
+                            grid-template-columns: 1fr; /* Single column on mobile */
+                            }
+                        </style>
+                        <group class=" border greyContent gap-3 p-5">
+                            <field name="name"/>
+                            <field name="dob"/>
+                            <field name="age"/>
+                            <field name="gender"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_doctor_tree" model="ir.ui.view">
+            <field name="name">doctor.tree</field>
+            <field name="model">doctors</field>
+            <field name="arch" type="xml">
+                <tree string="Doctors" class="hospital-tree">
+                    <field name="name"/>
+                </tree>
+            </field>
+        </record>
+
+
+        <record id="doctor_action" model="ir.actions.act_window">
+            <field name="name">Doctors</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">doctors</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+    </data>
+</odoo>
